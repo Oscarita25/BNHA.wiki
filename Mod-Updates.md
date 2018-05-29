@@ -2,6 +2,7 @@
 ***
 <p>
 <h3><b>Release! July 1st!</b><br></h3>
+<p>version 0.1b</p>
 <b>added:</b><br>
 <ul>
   <li>Stamina</li>
